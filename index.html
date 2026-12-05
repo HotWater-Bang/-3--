@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+
+<html class="ua-windows ua-webkit" lang="zh-CN"><head><meta charset="utf-8"/>
+<title>
+
+        豆瓣电影
+
+</title>
+<meta content="豆瓣电影提供最新的电影介绍及评论包括上映影片的影讯查询及购票服务。你可以记录想看、在看和看过的电影电视剧，顺便打分、写影评。根据你的口味，豆瓣电影会推荐好电影给你。" name="description"/>
+<link href="css/v0/douban.d574f4d637c8.css" rel="stylesheet" type="text/css"/>
+<link href="css/v0/_all.4011b6908a98.css" rel="stylesheet" type="text/css"/>
+<link href="css/v0/init.15f4b.css" rel="stylesheet"/>
+<link href="css/v0/screening.d0be4.css" rel="stylesheet"/>
+<link href="css/v0/5b112f756d9600ad.css" rel="stylesheet"/>
+<link href="css/v0/341.c.5048c.css" rel="stylesheet" type="text/css"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="css/local.css" rel="stylesheet"/><link href="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" rel="icon"/>
+<script defer="" src="js/v0/jquery-1.10.2.min.c3a7b608ebfa.js"></script>
+<script defer="" src="js/v0/slide.824a5.js"></script>
+<script defer="" src="data/movies.js"></script>
+<script defer="" src="js/home.js"></script>
+<link href="css/v0/bundle.css" rel="stylesheet" type="text/css"/>
+<link href="css/v0/bundle(1).css" rel="stylesheet" type="text/css"/>
+<link href="css/v0/index.3f4ef.css" rel="stylesheet"/>
+<link href="css/v0/billboard.cc362.css" rel="stylesheet"/>
+<link href="css/v0/social-icon.ad046.css" rel="stylesheet"/>
+</head>
+<body data-page="home">
+<div class="global-nav" id="db-global-nav">
+<div class="bd">
+<div class="top-nav-info">
+<ul>
+<li><span class="nav-static">提醒</span></li>
+<li><span class="nav-static">豆邮</span></li>
+<li><span class="nav-static bn-more">我的账号<span aria-hidden="true" class="arrow"></span></span></li>
+</ul>
+</div>
+<div class="top-nav-doubanapp">
+<a class="lnk-doubanapp" href="https://www.douban.com/doubanapp/app?channel=top-nav">下载豆瓣客户端</a>
+<div id="doubanapp-tip">
+<a class="tip-link" href="https://www.douban.com/doubanapp/app?channel=qipao">豆瓣 <span class="version">6.0</span> 全新发布</a>
+<a class="tip-close">×</a>
+</div>
+<div class="more-items" id="top-nav-appintro">
+<p class="appintro-title">豆瓣</p>
+<p class="qrcode">扫码直接下载</p>
+<div class="download">
+<a href="https://www.douban.com/doubanapp/redirect?channel=top-nav&amp;direct_dl=1&amp;download=iOS">iPhone</a>
+<span>·</span>
+<a class="download-android" href="https://www.douban.com/doubanapp/redirect?channel=top-nav&amp;direct_dl=1&amp;download=Android">Android</a>
+</div>
+</div>
+</div>
+<div class="global-nav-items">
+<ul>
+<li class="">
+<a href="https://www.douban.com/" target="_blank">豆瓣</a>
+</li>
+<li class="">
+<a href="https://book.douban.com/" target="_blank">读书</a>
+</li>
+<li class="on">
+<a href="index.html">电影</a>
+</li>
+<li class="">
+<a href="https://music.douban.com/" target="_blank">音乐</a>
+</li>
+<li class="">
+<a href="https://www.douban.com/podcast/" target="_blank">播客</a>
+</li>
+<li class="">
+<a href="https://www.douban.com/location" target="_blank">同城</a>
+</li>
+<li class="">
+<a href="https://www.douban.com/group" target="_blank">小组</a>
+</li>
+<li class="">
+<a href="https://read.douban.com/?dcs=top-nav&amp;dcm=douban" target="_blank">阅读</a>
+</li>
+<li class="">
+<a href="https://fm.douban.com/?from_=shire_top_nav" target="_blank">FM</a>
+</li>
+<li class="">
+<a href="https://time.douban.com/?dt_time_source=douban-web_top_nav" target="_blank">时间</a>
+</li>
+<li class="">
+<a href="https://market.douban.com/?utm_campaign=douban_top_nav&amp;utm_source=douban&amp;utm_medium=pc_web" target="_blank">豆品</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="nav" id="db-nav-movie">
+<div class="nav-wrap">
+<div class="nav-primary">
+<div class="nav-logo">
+<a href="index.html"><img src="assets/images/douban-movie-wordmark-2x.png" width="115" height="27" alt="豆瓣电影"/></a>
+</div>
+<div class="nav-search">
+<form action="https://search.douban.com/movie/subject_search" method="get">
+<fieldset>
+<legend>搜索：</legend>
+<label for="inp-query">
+</label>
+<div class="inp"><input autocomplete="off" id="inp-query" maxlength="60" name="search_text" placeholder="搜索电影、电视剧、综艺、影人" size="22" value=""/></div>
+<div class="inp-btn"><button class="nav-search-submit" type="submit" aria-label="搜索"></button></div>
+<input name="cat" type="hidden" value="1002"/>
+</fieldset>
+</form>
+</div>
+</div>
+</div>
+<div class="nav-secondary">
+<div class="nav-items">
+<ul>
+<li><span class="nav-static">我看</span></li>
+<li><a href="https://movie.douban.com/cinema/nowplaying/">影讯&amp;购票</a>
+</li>
+<li><a href="explore.html">选电影</a>
+</li>
+<li><a href="https://movie.douban.com/tv/">选剧集</a>
+</li>
+<li><a href="https://movie.douban.com/chart">排行榜</a>
+</li>
+<li><a href="https://movie.douban.com/review/best/">影评</a>
+</li>
+<li><a href="https://movie.douban.com/annual/2025/?fullscreen=1&amp;dt_from=movie_navigation">2025年度榜单</a>
+</li>
+<li><a href="https://c9.douban.com/app/standbyme-2025/?autorotate=false&amp;fullscreen=true&amp;hidenav=true&amp;monitor_screenshot=true&amp;df_from=web_navigation" target="_blank">2025年度报告</a>
+</li>
+</ul>
+</div>
+<a class="movieannual" href="https://movie.douban.com/annual/2025/?fullscreen=1&amp;source=movie_navigation_logo"><img src="assets/images/figma-movie-annual-2025.png" width="186" height="96" alt="2025 豆瓣年度电影榜单"/></a>
+</div>
+</div>
+<div id="wrapper">
+<div id="content">
+<div class="grid-16-8 clearfix">
+<div class="article">
+<div class="s" id="screening">
+<div class="screening-hd">
+<div class="ui-slide-control">
+<span class="prev-btn"><a class="btn-prev"></a></span>
+<span class="next-btn"><a class="btn-next"></a></span>
+</div>
+<div class="slide-tip"><span class="ui-slide-index">1</span> / <span class="ui-slide-max">16</span></div>
+<h2>正在热映<span><a href="https://movie.douban.com/cinema/nowplaying/">全部正在热映»</a></span><span><a href="https://movie.douban.com/later/">即将上映»</a></span></h2>
+</div>
+<div class="screening-bd">
+<ul class="ui-slide-content">
+<li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36778103/?from=showing">
+<img alt="悲惨世界" rel="nofollow" src="assets/images/p2937801208.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36778103/?from=showing" title="悲惨世界">悲惨世界</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36778103" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37154591/?from=showing">
+<img alt="泥面人" rel="nofollow" src="assets/images/p2937582871.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37154591/?from=showing" title="泥面人">泥面人</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37154591" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35115882/?from=showing">
+<img alt="请不走的门神" rel="nofollow" src="assets/images/p2937775720.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35115882/?from=showing" title="请不走的门神">请不走的门神</a>
+<span class="new-show"></span>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35115882" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36618556/?from=showing">
+<img alt="编个丈夫" rel="nofollow" src="assets/images/p2937802985.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36618556/?from=showing" title="编个丈夫">编个丈夫</a>
+<span class="new-show"></span>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36618556" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36963105/?from=showing">
+<img alt="目击者约瑟芬" rel="nofollow" src="assets/images/p2937659022.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36963105/?from=showing" title="目击者约瑟芬">目击者约瑟芬</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36963105" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36886420/?from=showing">
+<img alt="蛛楼" rel="nofollow" src="assets/images/p2937751196.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36886420/?from=showing" title="蛛楼">蛛楼</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36886420" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36915988/?from=showing">
+<img alt="饥饿游戏：收获日出" rel="nofollow" src="assets/images/p2937429510.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36915988/?from=showing" title="饥饿游戏：收获日出">饥饿游戏：收获日出</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36915988" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37822528/?from=showing">
+<img alt="珠穆朗玛：云中彼岸" rel="nofollow" src="assets/images/p2937280981.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37822528/?from=showing" title="珠穆朗玛：云中彼岸">珠穆朗玛：云中彼岸</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37822528" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37503053/?from=showing">
+<img alt="魔法秘境" rel="nofollow" src="assets/images/p2937074540.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37503053/?from=showing" title="魔法秘境">魔法秘境</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37503053" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36754344/?from=showing">
+<img alt="乌龙镇" rel="nofollow" src="assets/images/p2937725227.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36754344/?from=showing" title="乌龙镇">乌龙镇</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36754344" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37028707/?from=showing">
+<img alt="指尖谋杀" rel="nofollow" src="assets/images/p2937703349.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37028707/?from=showing" title="指尖谋杀">指尖谋杀</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.5</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37028707" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36313679/?from=showing">
+<img alt="时间里的爱人" rel="nofollow" src="assets/images/p2936889823.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36313679/?from=showing" title="时间里的爱人">时间里的爱人</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36313679" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35496649/?from=showing">
+<img alt="西游记之真假美猴王" rel="nofollow" src="assets/images/p2937946684.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35496649/?from=showing" title="西游记之真假美猴王">西游记之真假美猴王</a>
+<span class="new-show"></span>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35496649" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36494168/?from=showing">
+<img alt="喜欢了你一整个青春" rel="nofollow" src="assets/images/p2937458640.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36494168/?from=showing" title="喜欢了你一整个青春">喜欢了你一整个青春</a>
+<span class="new-show"></span>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36494168" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36098322/?from=showing">
+<img alt="循环街区" rel="nofollow" src="assets/images/p2937593655.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36098322/?from=showing" title="循环街区">循环街区</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36098322" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37322586/?from=showing">
+<img alt="生日快乐" rel="nofollow" src="assets/images/p2935834896.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37322586/?from=showing" title="生日快乐">生日快乐</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37322586" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/33412900/?from=showing">
+<img alt="二十四味" rel="nofollow" src="assets/images/p2937401916.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/33412900/?from=showing" title="二十四味">二十四味</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=33412900" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/33384223/?from=showing">
+<img alt="余生有你" rel="nofollow" src="assets/images/p2937907162.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/33384223/?from=showing" title="余生有你">余生有你</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=33384223" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35575567/?from=showing">
+<img alt="沙丘2" rel="nofollow" src="assets/images/p2937594025.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35575567/?from=showing" title="沙丘2">沙丘2</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">8.1</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35575567" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37247440/?from=showing">
+<img alt="七犬特攻·沙漠惊天" rel="nofollow" src="assets/images/p2937728278.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37247440/?from=showing" title="七犬特攻·沙漠惊天">七犬特攻·沙漠惊天</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37247440" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36596828/?from=showing">
+<img alt="蔓延" rel="nofollow" src="assets/images/p2899230623.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36596828/?from=showing" title="蔓延">蔓延</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36596828" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36808876/?from=showing">
+<img alt="奥德赛" rel="nofollow" src="assets/images/p2933569626.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36808876/?from=showing" title="奥德赛">奥德赛</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36808876" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37068446/?from=showing">
+<img alt="生化危机：爆发夜" rel="nofollow" src="assets/images/p2936442661.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37068446/?from=showing" title="生化危机：爆发夜">生化危机：爆发夜</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37068446" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35068655/?from=showing">
+<img alt="试探" rel="nofollow" src="assets/images/p2937437804.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35068655/?from=showing" title="试探">试探</a>
+</li>
+<li>
+<span class="rating-star allstar25"></span><span class="subject-rate">4.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35068655" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/3001114/?from=showing">
+<img alt="沙丘" rel="nofollow" src="assets/images/p2937593964.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/3001114/?from=showing" title="沙丘">沙丘</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.7</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=3001114" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37505711/?from=showing">
+<img alt="顾炎武" rel="nofollow" src="assets/images/p2937408247.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37505711/?from=showing" title="顾炎武">顾炎武</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37505711" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37409137/?from=showing">
+<img alt="我没错！" rel="nofollow" src="assets/images/p2937345969.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37409137/?from=showing" title="我没错！">我没错！</a>
+</li>
+<li>
+<span class="rating-star allstar30"></span><span class="subject-rate">5.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37409137" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/25798131/?from=showing">
+<img alt="疾速追杀" rel="nofollow" src="assets/images/p2936502228.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/25798131/?from=showing" title="疾速追杀">疾速追杀</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=25798131" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37295792/?from=showing">
+<img alt="心迷宫之三重罪" rel="nofollow" src="assets/images/p2937022178.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37295792/?from=showing" title="心迷宫之三重罪">心迷宫之三重罪</a>
+</li>
+<li>
+<span class="rating-star allstar30"></span><span class="subject-rate">5.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37295792" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/39031675/?from=showing">
+<img alt="金哲" rel="nofollow" src="assets/images/p2937372163.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/39031675/?from=showing" title="金哲">金哲</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=39031675" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37297313/?from=showing">
+<img alt="马兰花开的声音" rel="nofollow" src="assets/images/p2937533289.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37297313/?from=showing" title="马兰花开的声音">马兰花开的声音</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37297313" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37247814/?from=showing">
+<img alt="神探之痕迹‎" rel="nofollow" src="assets/images/p2935867001.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37247814/?from=showing" title="神探之痕迹‎">神探之痕迹‎</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37247814" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/23774856/?from=showing">
+<img alt="戴帽子的猫" rel="nofollow" src="assets/images/p2936530304.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/23774856/?from=showing" title="戴帽子的猫">戴帽子的猫</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.2</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=23774856" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36424371/?from=showing">
+<img alt="我们仅有一次的人生" rel="nofollow" src="assets/images/p2936815515.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36424371/?from=showing" title="我们仅有一次的人生">我们仅有一次的人生</a>
+</li>
+<li>
+<span class="rating-star allstar30"></span><span class="subject-rate">5.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36424371" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37450627/?from=showing">
+<img alt="痴迷" rel="nofollow" src="assets/images/p2934049524.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37450627/?from=showing" title="痴迷">痴迷</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37450627" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35211934/?from=showing">
+<img alt="深度安静" rel="nofollow" src="assets/images/p2923391533.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35211934/?from=showing" title="深度安静">深度安静</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35211934" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37344902/?from=showing">
+<img alt="小羊肖恩3：怪兽来袭" rel="nofollow" src="assets/images/p2936509282.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37344902/?from=showing" title="小羊肖恩3：怪兽来袭">小羊肖恩3：怪兽来袭</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">8.0</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37344902" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36154923/?from=showing">
+<img alt="爷爷奶奶那些事" rel="nofollow" src="assets/images/p2937161249.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36154923/?from=showing" title="爷爷奶奶那些事">爷爷奶奶那些事</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">8.2</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36154923" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/39020568/?from=showing">
+<img alt="黑楼凶魂" rel="nofollow" src="assets/images/p2937991235.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/39020568/?from=showing" title="黑楼凶魂">黑楼凶魂</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=39020568" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37407417/?from=showing">
+<img alt="决胜腊子口" rel="nofollow" src="assets/images/p2937772950.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37407417/?from=showing" title="决胜腊子口">决胜腊子口</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37407417" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37388286/?from=showing">
+<img alt="夫妻一场" rel="nofollow" src="assets/images/p2936798165.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37388286/?from=showing" title="夫妻一场">夫妻一场</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37388286" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36235977/?from=showing">
+<img alt="后室" rel="nofollow" src="assets/images/p2933327977.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36235977/?from=showing" title="后室">后室</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36235977" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1292001/?from=showing">
+<img alt="海上钢琴师" rel="nofollow" src="assets/images/p2914698334.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1292001/?from=showing" title="海上钢琴师">海上钢琴师</a>
+</li>
+<li>
+<span class="rating-star allstar50"></span><span class="subject-rate">9.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1292001" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/38230962/?from=showing">
+<img alt="我的身后是祖国" rel="nofollow" src="assets/images/p2929512665.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/38230962/?from=showing" title="我的身后是祖国">我的身后是祖国</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=38230962" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35622269/?from=showing">
+<img alt="霹雳英雄：素还真" rel="nofollow" src="assets/images/p2937648552.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35622269/?from=showing" title="霹雳英雄：素还真">霹雳英雄：素还真</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35622269" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36146246/?from=showing">
+<img alt="世界日出时" rel="nofollow" src="assets/images/p2937756380.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36146246/?from=showing" title="世界日出时">世界日出时</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36146246" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/27661975/?from=showing">
+<img alt="像风一样自由" rel="nofollow" src="assets/images/p2937577118.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/27661975/?from=showing" title="像风一样自由">像风一样自由</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=27661975" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37667015/?from=showing">
+<img alt="什么意思夫妇" rel="nofollow" src="assets/images/p2936493940.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37667015/?from=showing" title="什么意思夫妇">什么意思夫妇</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.3</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37667015" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35211543/?from=showing">
+<img alt="无可替代的你" rel="nofollow" src="assets/images/p2934252629.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35211543/?from=showing" title="无可替代的你">无可替代的你</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35211543" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1298759/?from=showing">
+<img alt="狗镇" rel="nofollow" src="assets/images/p2457169802.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1298759/?from=showing" title="狗镇">狗镇</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1298759" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36941224/?from=showing">
+<img alt="凤凰山下·词" rel="nofollow" src="assets/images/p2912659498.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36941224/?from=showing" title="凤凰山下·词">凤凰山下·词</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36941224" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/26764928/?from=showing">
+<img alt="脸庞，村庄" rel="nofollow" src="assets/images/p2459499263.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/26764928/?from=showing" title="脸庞，村庄">脸庞，村庄</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">9.1</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=26764928" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1301897/?from=showing">
+<img alt="何处是我朋友的家" rel="nofollow" src="assets/images/p2637230609.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1301897/?from=showing" title="何处是我朋友的家">何处是我朋友的家</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">9.0</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1301897" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/10756537/?from=showing">
+<img alt="杀死比尔：血色全传" rel="nofollow" src="assets/images/p2935283057.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/10756537/?from=showing" title="杀死比尔：血色全传">杀死比尔：血色全传</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.7</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=10756537" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/3285632/?from=showing">
+<img alt="都灵之马" rel="nofollow" src="assets/images/p2248876398.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/3285632/?from=showing" title="都灵之马">都灵之马</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=3285632" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1294531/?from=showing">
+<img alt="牺牲" rel="nofollow" src="assets/images/p456417673.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1294531/?from=showing" title="牺牲">牺牲</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.5</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1294531" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1323746/?from=showing">
+<img alt="小城之春" rel="nofollow" src="assets/images/p2029605819.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1323746/?from=showing" title="小城之春">小城之春</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.7</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1323746" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/35409362/?from=showing">
+<img alt="接近终点" rel="nofollow" src="assets/images/p2921262200.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/35409362/?from=showing" title="接近终点">接近终点</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.5</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=35409362" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1302542/?from=showing">
+<img alt="血迷宫" rel="nofollow" src="assets/images/p2170091763.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1302542/?from=showing" title="血迷宫">血迷宫</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1302542" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1400829/?from=showing">
+<img alt="我的舅舅" rel="nofollow" src="assets/images/p685838678.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1400829/?from=showing" title="我的舅舅">我的舅舅</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.6</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1400829" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1421673/?from=showing">
+<img alt="太太万岁" rel="nofollow" src="assets/images/p2593519474.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1421673/?from=showing" title="太太万岁">太太万岁</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1421673" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37403222/?from=showing">
+<img alt="重生2" rel="nofollow" src="assets/images/p2936087801.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37403222/?from=showing" title="重生2">重生2</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37403222" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/39073366/?from=showing">
+<img alt="彩色的明天" rel="nofollow" src="assets/images/p2937901054.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/39073366/?from=showing" title="彩色的明天">彩色的明天</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=39073366" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1295452/?from=showing">
+<img alt="子弹横飞百老汇" rel="nofollow" src="assets/images/p946721980.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1295452/?from=showing" title="子弹横飞百老汇">子弹横飞百老汇</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.5</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1295452" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1316560/?from=showing">
+<img alt="列宁格勒牛仔征美记" rel="nofollow" src="assets/images/p1652557747.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1316560/?from=showing" title="列宁格勒牛仔征美记">列宁格勒牛仔征美记</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1316560" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36464801/?from=showing">
+<img alt="象行记" rel="nofollow" src="assets/images/p2936862384.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36464801/?from=showing" title="象行记">象行记</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36464801" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1951286/?from=showing">
+<img alt="宇宙巨人：希曼崛起" rel="nofollow" src="assets/images/p2932404714.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1951286/?from=showing" title="宇宙巨人：希曼崛起">宇宙巨人：希曼崛起</a>
+</li>
+<li>
+<span class="rating-star allstar25"></span><span class="subject-rate">5.2</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1951286" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/39043049/?from=showing">
+<img alt="忽如一夜春风来" rel="nofollow" src="assets/images/p2937473021.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/39043049/?from=showing" title="忽如一夜春风来">忽如一夜春风来</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=39043049" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/37448125/?from=showing">
+<img alt="佟佟的异想世界" rel="nofollow" src="assets/images/p2937782484.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/37448125/?from=showing" title="佟佟的异想世界">佟佟的异想世界</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=37448125" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36791178/?from=showing">
+<img alt="汪汪队立大功大电影3：勇闯恐龙岛" rel="nofollow" src="assets/images/p2933198257.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36791178/?from=showing" title="汪汪队立大功大电影3：勇闯恐龙岛">汪汪队立大功大电影3：勇闯恐龙岛</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">7.1</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36791178" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/1296972/?from=showing">
+<img alt="在那河畔青草青" rel="nofollow" src="assets/images/p2165223193.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/1296972/?from=showing" title="在那河畔青草青">在那河畔青草青</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=1296972" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36964833/?from=showing">
+<img alt="小猪佩奇·完美假期" rel="nofollow" src="assets/images/p2935672158.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36964833/?from=showing" title="小猪佩奇·完美假期">小猪佩奇·完美假期</a>
+</li>
+<li>
+<span class="rating-star allstar35"></span><span class="subject-rate">6.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36964833" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/38686811/?from=showing">
+<img alt="追光者" rel="nofollow" src="assets/images/p2936073660.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/38686811/?from=showing" title="追光者">追光者</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=38686811" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/33422507/?from=showing">
+<img alt="大熊雨林" rel="nofollow" src="assets/images/p2935337748.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/33422507/?from=showing" title="大熊雨林">大熊雨林</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.4</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=33422507" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/36761980/?from=showing">
+<img alt="蓝鲸：庞然大物归来" rel="nofollow" src="assets/images/p2925127102.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/36761980/?from=showing" title="蓝鲸：庞然大物归来">蓝鲸：庞然大物归来</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=36761980" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item s">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/26421039/?from=showing">
+<img alt="穆桂英挂帅(京剧)" rel="nofollow" src="assets/images/p2456564275.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/26421039/?from=showing" title="穆桂英挂帅(京剧)">穆桂英挂帅(京剧)</a>
+</li>
+<li>
+<span class="rating-star allstar45"></span><span class="subject-rate">8.8</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=26421039" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/26347311/?from=showing">
+<img alt="状元媒(京剧)" rel="nofollow" src="assets/images/p2241064547.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/26347311/?from=showing" title="状元媒(京剧)">状元媒(京剧)</a>
+</li>
+<li>
+<span class="rating-star allstar40"></span><span class="subject-rate">7.9</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=26347311" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/27005362/?from=showing">
+<img alt="赵氏孤儿(京剧)" rel="nofollow" src="assets/images/p2456564393.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/27005362/?from=showing" title="赵氏孤儿(京剧)">赵氏孤儿(京剧)</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=27005362" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+<ul>
+<li class="poster">
+<a href="https://movie.douban.com/subject/27005365/?from=showing">
+<img alt="谢瑶环(京剧)" rel="nofollow" src="assets/images/p2456564071.webp"/>
+</a>
+</li>
+<li class="title">
+<a href="https://movie.douban.com/subject/27005365/?from=showing" title="谢瑶环(京剧)">谢瑶环(京剧)</a>
+</li>
+<li>
+<span class="text-tip">暂无评分</span>
+</li>
+<li class="ticket_btn"><span><a href="https://movie.douban.com/ticket/redirect/?movie_id=27005365" target="_blank">选座购票</a></span></li>
+</ul>
+</li><li class="ui-slide-item">
+</li></ul>
+</div>
+</div>
+<div id="recent-hot">
+<div class="recent-hot">
+  <div class="recent-hot-movie">
+    <div class="recent-hot-item is_movie">
+      <div class="recent-hot-item-header">
+        <div class="recent-hot-item-title">最近热门电影</div>
+        <div class="recent-hot-item-tags">
+          <div class="recent-hot-item-tag tag-selected">热门</div>
+          <div class="recent-hot-item-tag">最新</div>
+          <div class="recent-hot-item-tag">豆瓣高分</div>
+          <div class="recent-hot-item-tag">冷门佳片</div>
+          <div class="recent-hot-item-tag">华语</div>
+          <div class="recent-hot-item-tag">欧美</div>
+          <div class="recent-hot-item-tag">韩国</div>
+          <div class="recent-hot-item-tag">日本</div>
+        </div>
+        <div class="recent-hot-item-more"><a href="explore.html">更多»</a></div>
+      </div>
+      <div class="recent-hot-item-swiper swiper-container swiper-container-horizontal">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="0">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36847425">
+                <div class="subject-card-item-cover">
+                  <img alt="可能的爱" src="assets/images/p2935488630.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">可能的爱</span><span class="subject-card-item-rating-score">8.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37168181">
+                <div class="subject-card-item-cover">
+                  <img alt="峡湾" src="assets/images/p2935830446.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">峡湾</span><span class="subject-card-item-rating-score">8.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37296243">
+                <div class="subject-card-item-cover">
+                  <img alt="克里夫·布斯的惊险再冒险" src="assets/images/p2937172632.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">克里夫·布斯的惊险再冒险</span><span class="subject-card-item-rating-score">7.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37354866">
+                <div class="subject-card-item-cover">
+                  <img alt="心犬相随" src="assets/images/p2933001042.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">心犬相随</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36415264">
+                <div class="subject-card-item-cover">
+                  <img alt="误杀瞒天记3" src="assets/images/p2937863248.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">误杀瞒天记3</span><span class="subject-card-item-rating-score">7.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37305697">
+                <div class="subject-card-item-cover">
+                  <img alt="蚊子杯：最后一役" src="assets/images/p2935699033.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">蚊子杯：最后一役</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37383586">
+                <div class="subject-card-item-cover">
+                  <img alt="童话继姐妹" src="assets/images/p2937894667.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">童话继姐妹</span><span class="subject-card-item-rating-score">7.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36618556">
+                <div class="subject-card-item-cover">
+                  <img alt="编个丈夫" src="assets/images/p2937802985.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">编个丈夫</span><span class="subject-card-item-rating-score">7.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36871702">
+                <div class="subject-card-item-cover">
+                  <img alt="社交清算" src="assets/images/p2937741434.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">社交清算</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35811064">
+                <div class="subject-card-item-cover">
+                  <img alt="欢迎来龙餐馆" src="assets/images/p2935109312.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">欢迎来龙餐馆</span><span class="subject-card-item-rating-score">8.7</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide swiper-slide-next" data-swiper-slide-index="1">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37342630">
+                <div class="subject-card-item-cover">
+                  <img alt="突如其来" src="assets/images/p2931445409.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">突如其来</span><span class="subject-card-item-rating-score">7.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37317907">
+                <div class="subject-card-item-cover">
+                  <img alt="另一个妈妈" src="assets/images/p2935858295.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">另一个妈妈</span><span class="subject-card-item-rating-score">5.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37332150">
+                <div class="subject-card-item-cover">
+                  <img alt="名侦探柯南：高速公路的堕天使" src="assets/images/p2931453638.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">名侦探柯南：高速公路的堕天使</span><span class="subject-card-item-rating-score">5.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37446297">
+                <div class="subject-card-item-cover">
+                  <img alt="逃出布迪秀" src="assets/images/p2934286660.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">逃出布迪秀</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36882191">
+                <div class="subject-card-item-cover">
+                  <img alt="八仙！" src="assets/images/p2934074566.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">八仙！</span><span class="subject-card-item-rating-score">8.2</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37487816">
+                <div class="subject-card-item-cover">
+                  <img alt="故土" src="assets/images/p2935691855.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">故土</span><span class="subject-card-item-rating-score">7.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36828393">
+                <div class="subject-card-item-cover">
+                  <img alt="野兽之心" src="assets/images/p2933185536.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">野兽之心</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37508847">
+                <div class="subject-card-item-cover">
+                  <img alt="空枪" src="assets/images/p2934946788.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">空枪</span><span class="subject-card-item-rating-score">7.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36806762">
+                <div class="subject-card-item-cover">
+                  <img alt="鲸口脱险" src="assets/images/p2935800697.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">鲸口脱险</span><span class="subject-card-item-rating-score">6.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37087760">
+                <div class="subject-card-item-cover">
+                  <img alt="黄金时段" src="assets/images/p2934707795.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">黄金时段</span><span class="subject-card-item-rating-score">6.2</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide" data-swiper-slide-index="2">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37068446">
+                <div class="subject-card-item-cover">
+                  <img alt="生化危机：爆发夜" src="assets/images/p2936442661.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">生化危机：爆发夜</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/34994782">
+                <div class="subject-card-item-cover">
+                  <img alt="育种师" src="assets/images/p2932450362.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">育种师</span><span class="subject-card-item-rating-score">5.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35322132">
+                <div class="subject-card-item-cover">
+                  <img alt="罗斯" src="assets/images/p2935294362.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">罗斯</span><span class="subject-card-item-rating-score">8.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37124892">
+                <div class="subject-card-item-cover">
+                  <img alt="不存在的罪人" src="assets/images/p2934844988.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">不存在的罪人</span><span class="subject-card-item-rating-score">5.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37107254">
+                <div class="subject-card-item-cover">
+                  <img alt="末世行者" src="assets/images/p2931652234.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">末世行者</span><span class="subject-card-item-rating-score">6.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/38586131">
+                <div class="subject-card-item-cover">
+                  <img alt="多萝西" src="assets/images/p2937056009.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">多萝西</span><span class="subject-card-item-rating-score">8.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35275131">
+                <div class="subject-card-item-cover">
+                  <img alt="去你的岛" src="assets/images/p2934742318.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">去你的岛</span><span class="subject-card-item-rating-score">7.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37516455">
+                <div class="subject-card-item-cover">
+                  <img alt="杯雪·一战成名" src="assets/images/p2936719035.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">杯雪·一战成名</span><span class="subject-card-item-rating-score">7.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36956594">
+                <div class="subject-card-item-cover">
+                  <img alt="穿普拉达的女王2" src="assets/images/p2930952195.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">穿普拉达的女王2</span><span class="subject-card-item-rating-score">6.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36159749">
+                <div class="subject-card-item-cover">
+                  <img alt="每时每刻" src="assets/images/p2932646643.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">每时每刻</span><span class="subject-card-item-rating-score">7.4</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide" data-swiper-slide-index="3">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36179101">
+                <div class="subject-card-item-cover">
+                  <img alt="希望" src="assets/images/p2933326871.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">希望</span><span class="subject-card-item-rating-score">5.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36246195">
+                <div class="subject-card-item-cover">
+                  <img alt="蜘蛛侠：崭新之日" src="assets/images/p2934276912.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">蜘蛛侠：崭新之日</span><span class="subject-card-item-rating-score">7.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35765242">
+                <div class="subject-card-item-cover">
+                  <img alt="茫然女王" src="assets/images/p2930593644.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">茫然女王</span><span class="subject-card-item-rating-score">7.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37134880">
+                <div class="subject-card-item-cover">
+                  <img alt="老千4：别西卜之歌" src="assets/images/p2935460102.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">老千4：别西卜之歌</span><span class="subject-card-item-rating-score">6.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36808876">
+                <div class="subject-card-item-cover">
+                  <img alt="奥德赛" src="assets/images/p2933569626.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">奥德赛</span><span class="subject-card-item-rating-score">8.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36236921">
+                <div class="subject-card-item-cover">
+                  <img alt="天才谋杀法" src="assets/images/p2937636770.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">天才谋杀法</span><span class="subject-card-item-rating-score">6.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35801126">
+                <div class="subject-card-item-cover">
+                  <img alt="激情邀约" src="assets/images/p2932993239.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">激情邀约</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37269580">
+                <div class="subject-card-item-cover">
+                  <img alt="温柔的怪物" src="assets/images/p2935867913.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">温柔的怪物</span><span class="subject-card-item-rating-score">5.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36801617">
+                <div class="subject-card-item-cover">
+                  <img alt="瘴气营地的青春性事与死亡" src="assets/images/p2936992839.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">瘴气营地的青春性事与死亡</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35010610">
+                <div class="subject-card-item-cover">
+                  <img alt="挽救计划" src="assets/images/p2931370692.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">挽救计划</span><span class="subject-card-item-rating-score">8.6</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide swiper-slide-duplicate-prev" data-swiper-slide-index="4">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35244246">
+                <div class="subject-card-item-cover">
+                  <img alt="敦煌英雄" src="assets/images/p2936069048.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">敦煌英雄</span><span class="subject-card-item-rating-score">5.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36903929">
+                <div class="subject-card-item-cover">
+                  <img alt="燃烧吧！爸爸" src="assets/images/p2935535832.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">燃烧吧！爸爸</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37811556">
+                <div class="subject-card-item-cover">
+                  <img alt="狗狗的完美圣诞节" src="assets/images/p2937207031.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">狗狗的完美圣诞节</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37363852">
+                <div class="subject-card-item-cover">
+                  <img alt="入夜不再" src="assets/images/p2935125534.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">入夜不再</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36937765">
+                <div class="subject-card-item-cover">
+                  <img alt="一个部门的诞生" src="assets/images/p2933113603.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">一个部门的诞生</span><span class="subject-card-item-rating-score">7.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/36238849">
+                <div class="subject-card-item-cover">
+                  <img alt="玩具总动员5" src="assets/images/p2933391462.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">玩具总动员5</span><span class="subject-card-item-rating-score">8.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37100986">
+                <div class="subject-card-item-cover">
+                  <img alt="纸老虎" src="assets/images/p2936024907.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">纸老虎</span><span class="subject-card-item-rating-score">6.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/37806058">
+                <div class="subject-card-item-cover">
+                  <img alt="寒夜怪谈" src="assets/images/p2934346911.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">寒夜怪谈</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/38405371">
+                <div class="subject-card-item-cover">
+                  <img alt="电影 假面骑士Zeztz 告别的任务" src="assets/images/p2933248318.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">电影 假面骑士Zeztz 告别的任务</span><span class="subject-card-item-rating-score">8.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/movie/35954702">
+                <div class="subject-card-item-cover">
+                  <img alt="向往的冒险" src="assets/images/p2932671069.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">向往的冒险</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-nav">
+          <div aria-label="Previous slide" class="swiper-button-prev" role="button" tabindex="0"></div>
+          <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets">
+            <span aria-label="Go to slide 1" class="swiper-pagination-bullet swiper-pagination-bullet-active" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 2" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 3" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 4" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 5" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+          </div>
+          <div aria-label="Next slide" class="swiper-button-next" role="button" tabindex="0"></div>
+        </div>
+        <span aria-atomic="true" aria-live="assertive" class="swiper-notification"></span>
+      </div>
+    </div>
+  </div>
+  <div class="recent-hot-tv">
+    <div class="recent-hot-item">
+      <div class="recent-hot-item-header">
+        <div class="recent-hot-item-title">最近热门电视剧</div>
+        <div class="recent-hot-item-tags">
+          <div class="recent-hot-item-tag tag-selected">综合</div>
+          <div class="recent-hot-item-tag">国产剧</div>
+          <div class="recent-hot-item-tag">综艺</div>
+          <div class="recent-hot-item-tag">欧美剧</div>
+          <div class="recent-hot-item-tag">日剧</div>
+          <div class="recent-hot-item-tag">韩剧</div>
+          <div class="recent-hot-item-tag">动画</div>
+          <div class="recent-hot-item-tag">纪录片</div>
+          <div class="recent-hot-item-tag">短剧</div>
+        </div>
+        <div class="recent-hot-item-more"><a href="https://movie.douban.com/tv?support_type=tv&amp;is_all=false&amp;category=tv&amp;type=tv" target="_blank">更多»</a></div>
+      </div>
+      <div class="recent-hot-item-swiper swiper-container swiper-container-horizontal">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide swiper-slide-active" data-swiper-slide-index="0">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/35235320">
+                <div class="subject-card-item-cover">
+                  <img alt="两京十五日" src="assets/images/p2937593221.jpg"/>
+                  <div class="subject-card-item-episodes-info">26集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">两京十五日</span><span class="subject-card-item-rating-score">6.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36449466">
+                <div class="subject-card-item-cover">
+                  <img alt="此刻的生活" src="assets/images/p2937989359.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至6集</div>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">此刻的生活</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37806882">
+                <div class="subject-card-item-cover">
+                  <img alt="我的有罪之人" src="assets/images/p2935797899.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">我的有罪之人</span><span class="subject-card-item-rating-score">8.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36689621">
+                <div class="subject-card-item-cover">
+                  <img alt="今天是太阳雨" src="assets/images/p2935903589.jpg"/>
+                  <div class="subject-card-item-episodes-info">24集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">今天是太阳雨</span><span class="subject-card-item-rating-score">7.9</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36675942">
+                <div class="subject-card-item-cover">
+                  <img alt="小城良方" src="assets/images/p2936709341.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">小城良方</span><span class="subject-card-item-rating-score">8.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/35235327">
+                <div class="subject-card-item-cover">
+                  <img alt="古乐风华录" src="assets/images/p2922758741.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至14集</div>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">古乐风华录</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36977822">
+                <div class="subject-card-item-cover">
+                  <img alt="十万狂花入梦来" src="assets/images/p2935866961.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至27集</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">十万狂花入梦来</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37109676">
+                <div class="subject-card-item-cover">
+                  <img alt="谷雨" src="assets/images/p2936897680.jpg"/>
+                  <div class="subject-card-item-episodes-info">30集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">谷雨</span><span class="subject-card-item-rating-score">6.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37191789">
+                <div class="subject-card-item-cover">
+                  <img alt="嫁金钗" src="assets/images/p2936594583.jpg"/>
+                  <div class="subject-card-item-episodes-info">30集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">嫁金钗</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/27296651">
+                <div class="subject-card-item-cover">
+                  <img alt="不为人知的故事" src="assets/images/p2937833883.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至15集</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">不为人知的故事</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide swiper-slide-next" data-swiper-slide-index="1">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/38356260">
+                <div class="subject-card-item-cover">
+                  <img alt="宝珠" src="assets/images/p2937533554.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">宝珠</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37069670">
+                <div class="subject-card-item-cover">
+                  <img alt="百日谎言" src="assets/images/p2936004507.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">百日谎言</span><span class="subject-card-item-rating-score">8.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37296949">
+                <div class="subject-card-item-cover">
+                  <img alt="蒸蒸日上" src="assets/images/p2936476679.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">蒸蒸日上</span><span class="subject-card-item-rating-score">7.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37813694">
+                <div class="subject-card-item-cover">
+                  <img alt="愚者之夜" src="assets/images/p2937815047.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">愚者之夜</span><span class="subject-card-item-rating-score">7.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/30145677">
+                <div class="subject-card-item-cover">
+                  <img alt="青春共体 第一季" src="assets/images/p2937427662.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">青春共体 第一季</span><span class="subject-card-item-rating-score">7.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36155236">
+                <div class="subject-card-item-cover">
+                  <img alt="伟大的长征" src="assets/images/p2936465959.jpg"/>
+                  <div class="subject-card-item-episodes-info">60集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">伟大的长征</span><span class="subject-card-item-rating-score">8.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36618936">
+                <div class="subject-card-item-cover">
+                  <img alt="无声的回响" src="assets/images/p2908208835.jpg"/>
+                  <div class="subject-card-item-episodes-info">14集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">无声的回响</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36449295">
+                <div class="subject-card-item-cover">
+                  <img alt="兰香如故" src="assets/images/p2933527614.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">兰香如故</span><span class="subject-card-item-rating-score">7.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37042229">
+                <div class="subject-card-item-cover">
+                  <img alt="醉梦" src="assets/images/p2936594830.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">醉梦</span><span class="subject-card-item-rating-score">7.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37070173">
+                <div class="subject-card-item-cover">
+                  <img alt="傲慢与偏见" src="assets/images/p2937070469.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">傲慢与偏见</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide" data-swiper-slide-index="2">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37235560">
+                <div class="subject-card-item-cover">
+                  <img alt="Doctor X：白色黑手党时代" src="assets/images/p2935916102.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">Doctor X：白色黑手党时代</span><span class="subject-card-item-rating-score">8.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37560173">
+                <div class="subject-card-item-cover">
+                  <img alt="余红旧事" src="assets/images/p2936223841.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">余红旧事</span><span class="subject-card-item-rating-score">7.8</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37463990">
+                <div class="subject-card-item-cover">
+                  <img alt="疾风劲草" src="assets/images/p2937884538.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至4集</div>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">疾风劲草</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36137784">
+                <div class="subject-card-item-cover">
+                  <img alt="幻视任务" src="assets/images/p2936506433.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">幻视任务</span><span class="subject-card-item-rating-score">8.6</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36942992">
+                <div class="subject-card-item-cover">
+                  <img alt="走马上任" src="assets/images/p2922760095.jpg"/>
+                  <div class="subject-card-item-episodes-info">40集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">走马上任</span><span class="subject-card-item-rating-score">6.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37218278">
+                <div class="subject-card-item-cover">
+                  <img alt="翠鸟谋杀案" src="assets/images/p2935049923.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">翠鸟谋杀案</span><span class="subject-card-item-rating-score">8.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/35861007">
+                <div class="subject-card-item-cover">
+                  <img alt="尚公主" src="assets/images/p2936873942.jpg"/>
+                  <div class="subject-card-item-episodes-info">40集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">尚公主</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36155994">
+                <div class="subject-card-item-cover">
+                  <img alt="多喜一家人" src="assets/images/p2937033477.jpg"/>
+                  <div class="subject-card-item-episodes-info">更新至26集</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">多喜一家人</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/35674172">
+                <div class="subject-card-item-cover">
+                  <img alt="银翼杀手2099" src="assets/images/p2936992833.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">银翼杀手2099</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36295508">
+                <div class="subject-card-item-cover">
+                  <img alt="风生水起" src="assets/images/p2936845544.jpg"/>
+                  <div class="subject-card-item-episodes-info">24集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">风生水起</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide" data-swiper-slide-index="3">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37070530">
+                <div class="subject-card-item-cover">
+                  <img alt="玫瑰战争" src="assets/images/p2937183448.jpg"/>
+                  <div class="subject-card-item-episodes-info">25集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">玫瑰战争</span><span class="subject-card-item-rating-score">7.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37210712">
+                <div class="subject-card-item-cover">
+                  <img alt="末路兼职" src="assets/images/p2936279046.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">末路兼职</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37071110">
+                <div class="subject-card-item-cover">
+                  <img alt="再婚皇后" src="assets/images/p2935889112.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">再婚皇后</span><span class="subject-card-item-rating-score">6.0</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37297001">
+                <div class="subject-card-item-cover">
+                  <img alt="我不是大师" src="assets/images/p2935858538.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">我不是大师</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37070518">
+                <div class="subject-card-item-cover">
+                  <img alt="玉簟秋" src="assets/images/p2926678761.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">玉簟秋</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/39018014">
+                <div class="subject-card-item-cover">
+                  <img alt="午夜规则" src="assets/images/p2937159421.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">午夜规则</span><span class="subject-card-item-rating-score">7.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37172429">
+                <div class="subject-card-item-cover">
+                  <img alt="罪蓝之路" src="assets/images/p2937233193.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">罪蓝之路</span><span class="subject-card-item-rating-score">6.5</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36689816">
+                <div class="subject-card-item-cover">
+                  <img alt="流人 第六季" src="assets/images/p2935061677.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">流人 第六季</span><span class="subject-card-item-rating-score">7.1</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36961929">
+                <div class="subject-card-item-cover">
+                  <img alt="有人刚好提起我吗？" src="assets/images/p2936110521.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">有人刚好提起我吗？</span><span class="subject-card-item-rating-score">8.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37515496">
+                <div class="subject-card-item-cover">
+                  <img alt="狩猎之妻 第二季" src="assets/images/p2937069056.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">狩猎之妻 第二季</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+          </div>
+          <div class="swiper-slide swiper-slide-duplicate-prev" data-swiper-slide-index="4">
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37141950">
+                <div class="subject-card-item-cover">
+                  <img alt="甜豌豆 第二季" src="assets/images/p2937638144.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">甜豌豆 第二季</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36962068">
+                <div class="subject-card-item-cover">
+                  <img alt="美人余" src="assets/images/p2936557042.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">美人余</span><span class="subject-card-item-rating-score">6.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36801678">
+                <div class="subject-card-item-cover">
+                  <img alt="指环王：力量之戒 第三季" src="assets/images/p2936827360.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">指环王：力量之戒 第三季</span><span class="subject-card-item-rating-score">7.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37404933">
+                <div class="subject-card-item-cover">
+                  <img alt="核潜密令" src="assets/images/p2937753343.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><div class="subject-card-item-new">新</div><span class="subject-card-item-title"><span class="subject-card-item-title-text">核潜密令</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36809913">
+                <div class="subject-card-item-cover">
+                  <img alt="折月亮" src="assets/images/p2924723331.jpg"/>
+                  <div class="subject-card-item-episodes-info">27集全</div>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">折月亮</span><span class="subject-card-item-rating-score">4.7</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37413245">
+                <div class="subject-card-item-cover">
+                  <img alt="怪物：丽兹·波顿的故事" src="assets/images/p2935880473.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">怪物：丽兹·波顿的故事</span><span class="subject-card-item-rating-score">7.3</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36217872">
+                <div class="subject-card-item-cover">
+                  <img alt="我们的蓝调时光" src="assets/images/p2937280643.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">我们的蓝调时光</span><span class="subject-card-item-rating-score subject-card-item-rating-score-zero">暂无评分</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/37105547">
+                <div class="subject-card-item-cover">
+                  <img alt="璀璨之城" src="assets/images/p2936417022.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">璀璨之城</span><span class="subject-card-item-rating-score">5.4</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/36314809">
+                <div class="subject-card-item-cover">
+                  <img alt="交锋" src="assets/images/p2935561963.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">交锋</span><span class="subject-card-item-rating-score">7.2</span></span></div>
+              </a>
+            </div>
+            <div class="subject-card">
+              <a class="subject-card-item" href="https://www.douban.com/doubanapp/dispatch?uri=/tv/39029178">
+                <div class="subject-card-item-cover">
+                  <img alt="一昭成名" src="assets/images/p2938028955.jpg"/>
+                </div>
+                <div class="subject-card-item-info"><span class="subject-card-item-title"><span class="subject-card-item-title-text">一昭成名</span><span class="subject-card-item-rating-score">8.4</span></span></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-nav">
+          <div aria-label="Previous slide" class="swiper-button-prev" role="button" tabindex="0"></div>
+          <div class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets">
+            <span aria-label="Go to slide 1" class="swiper-pagination-bullet swiper-pagination-bullet-active" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 2" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 3" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 4" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+            <span aria-label="Go to slide 5" class="swiper-pagination-bullet" role="button" tabindex="0"></span>
+          </div>
+          <div aria-label="Next slide" class="swiper-button-next" role="button" tabindex="0"></div>
+        </div>
+        <span aria-atomic="true" aria-live="assertive" class="swiper-notification"></span>
+      </div>
+    </div>
+  </div>
+</div></div>
+<div id="gallery-frames">
+<div class="gallery-hd">
+<div class="gallery-ui-slide-control">
+<span class="prev-btn"><a class="gallery-btn-prev"></a></span>
+<span class="next-btn"><a class="gallery-btn-next"></a></span>
+</div>
+<div class="slide-tip"><span class="gallery-ui-slide-index">1</span> / <span class="gallery-ui-slide-max">1</span></div>
+<h2>热门推荐</h2>
+</div>
+<div id="hot-gallery">
+<ul class="ui-slide-content">
+<li class="ui-slide-item">
+<div class="gallery-frame">
+<a href="https://movie.douban.com/annual/2025/?fullscreen=1&amp;dt_from=doubanmovie?from=gallery" target="_blank">
+<img alt="「豆瓣2025年度电影榜单」正式上线！" height="240" src="assets/images/445b148981b68d6.jpg" width="350"/>
+</a>
+<div class="gallery-detail">
+<div class="gallery-hd">
+<a href="https://movie.douban.com/annual/2025/?fullscreen=1&amp;dt_from=doubanmovie?from=gallery" target="_blank">
+<h3>「豆瓣2025年度电影榜单」正式上线！</h3>
+</a>
+</div>
+<div class="gallery-bd">
+<p>
+
+                点击查看完整榜单，开启全年佳片好剧大赏。
+
+            </p>
+</div>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div id="reviews">
+<div class="reviews-hd">
+<h2>最受欢迎的影评<span><a href="https://movie.douban.com/review/best/">更多热门影评»</a></span><span><a href="https://movie.douban.com/review/latest/">新片影评»</a></span></h2>
+</div>
+<div class="reviews-bd">
+<div class="review">
+<div class="review-hd">
+<a href="https://movie.douban.com/subject/37154591/?from=reviews">
+<img alt="泥面人" class="lazy loaded-poster" src="assets/images/p2937582871.webp"/>
+</a>
+</div>
+<div class="review-bd">
+<h3><a href="https://movie.douban.com/review/17921924/">结局的个人解读，女主到底有没有被吃掉</a></h3>
+<div class="review-meta">
+<a href="https://www.douban.com/people/185452778/">京都的夜晚</a> 评论
+
+                <a href="https://movie.douban.com/subject/37154591/?from=reviews">《泥面人》</a>
+<span class="allstar50"></span>
+</div>
+<div class="review-content">
+
+                为何杀警察，他是想直接告诉女主警察死了，他爱她，可以变成那个警察，两人在一起，他就是这么一个自我的人，全片最有深度的一段 结尾我倾向于男主没有疯，没有吃了女主，女主是他的唯一，他那么爱她怎么会吃她。...
+
+                <a href="https://movie.douban.com/review/17921924/">(全文)</a>
+</div>
+</div>
+</div>
+<div class="review">
+<div class="review-hd">
+<a href="https://movie.douban.com/subject/30409439/?from=reviews">
+<img alt="兹山鱼谱" class="lazy loaded-poster" src="assets/images/p2634952893.webp"/>
+</a>
+</div>
+<div class="review-bd">
+<h3><a href="https://movie.douban.com/review/17927615/">《兹山鱼谱》观后感</a></h3>
+<div class="review-meta">
+<a href="https://www.douban.com/people/281011068/">漫天风雪</a> 评论
+
+                <a href="https://movie.douban.com/subject/30409439/?from=reviews">《兹山鱼谱》</a>
+<span class="allstar50"></span>
+</div>
+<div class="review-content">
+
+                影片通过老师这一人物形象，从侧面映衬出昌大的性格与思想，使其人物形象更加立体鲜活。昌大所面临的困境，实际上是个人出身与政治身份之间的矛盾，也是为王服务与为百姓服务两种价值取向之间的冲突。入仕之后，...
+
+                <a href="https://movie.douban.com/review/17927615/">(全文)</a>
+</div>
+</div>
+</div>
+<div class="review">
+<div class="review-hd">
+<a href="https://movie.douban.com/subject/1477848/?from=reviews">
+<img alt="疯狂的爱情" class="lazy" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="/>
+</a>
+</div>
+<div class="review-bd">
+<h3><a href="https://movie.douban.com/review/17931931/">秘密法则 · 访谈｜时间溢出：里维特谈《疯狂的爱情》</a></h3>
+<div class="review-meta">
+<a href="https://www.douban.com/people/TheDissidents/">异见者</a> 评论
+
+                <a href="https://movie.douban.com/subject/1477848/?from=reviews">《疯狂的爱情》</a>
+<span class="allstar0"></span>
+</div>
+<div class="review-content">
+
+                原标题：Le temps déborde 采访 / 雅克·奥蒙[Jacques Aumont]、让－路易·科莫利[Jean-Louis Comolli]、让·纳尔博尼[Jean Narboni]、西尔维·皮埃尔[Sylvie Pierre] 受访 / 雅克·里维特[Jacques Rivette] 译 ...
+
+                <a href="https://movie.douban.com/review/17931931/">(全文)</a>
+</div>
+</div>
+</div>
+<div class="review last">
+<div class="review-hd">
+<a href="https://movie.douban.com/subject/36915988/?from=reviews">
+<img alt="饥饿游戏：收获日出" class="lazy" src="assets/images/p2937429510.webp"/>
+</a>
+</div>
+<div class="review-bd">
+<h3><a href="https://movie.douban.com/review/17908725/">世界上没有无缘无故的恨也没有无缘无故的爱——人物动机的重要性</a></h3>
+<div class="review-meta">
+<a href="https://www.douban.com/people/160987642/">唐乐</a> 评论
+
+                <a href="https://movie.douban.com/subject/36915988/?from=reviews">《饥饿游戏：收获日出》</a>
+<span class="allstar30"></span>
+</div>
+<div class="review-content">
+
+                饥饿游戏系列除了大逃杀式的青春惊悚要素外，作为小说的真正底蕴在于，以游戏的表面，暗藏政治的漩涡，通过通俗易懂的娱乐形式，来表达压迫与反压迫，暴力与反暴力，正义与伪正义等等。 而之所以电影带来了比小说...
+
+                <a href="https://movie.douban.com/review/17908725/">(全文)</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="aside">
+<div class="rating_answer">
+<ul>
+<li>
+<a href="https://blog.douban.com/douban/2015/12/18/3060/" target="_blank">豆瓣电影评分八问</a>
+</li>
+</ul>
+</div>
+<figure class="local-ad">
+  <img src="assets/images/figma-doubao-ad.jpg" width="600" height="500" alt="豆包宣传图"/>
+  <figcaption>广告</figcaption>
+</figure>
+<div class="s" id="billboard">
+<div class="billboard-hd">
+<h2>一周口碑榜<span><a href="https://movie.douban.com/chart">更多榜单»</a></span></h2>
+</div>
+<div class="billboard-bd">
+<table>
+<tbody><tr>
+<td class="order">1</td>
+<td class="title"><a href="https://movie.douban.com/subject/38643086/">一切如你所见</a></td>
+</tr>
+<tr>
+<td class="order">2</td>
+<td class="title"><a href="https://movie.douban.com/subject/37168181/">峡湾</a></td>
+</tr>
+<tr>
+<td class="order">3</td>
+<td class="title"><a href="https://movie.douban.com/subject/37487816/">故土</a></td>
+</tr>
+<tr>
+<td class="order">4</td>
+<td class="title"><a href="https://movie.douban.com/subject/37383586/">童话继姐妹</a></td>
+</tr>
+<tr>
+<td class="order">5</td>
+<td class="title"><a href="https://movie.douban.com/subject/38586131/">多萝西</a></td>
+</tr>
+<tr>
+<td class="order">6</td>
+<td class="title"><a href="https://movie.douban.com/subject/36618556/">编个丈夫</a></td>
+</tr>
+<tr>
+<td class="order">7</td>
+<td class="title"><a href="https://movie.douban.com/subject/37305697/">蚊子杯：最后一役</a></td>
+</tr>
+<tr>
+<td class="order">8</td>
+<td class="title"><a href="https://movie.douban.com/subject/36404279/">马斯克</a></td>
+</tr>
+<tr>
+<td class="order">9</td>
+<td class="title"><a href="https://movie.douban.com/subject/36950814/">我的妻子哭了</a></td>
+</tr>
+<tr>
+<td class="order">10</td>
+<td class="title"><a href="https://movie.douban.com/subject/37811556/">狗狗的完美圣诞节</a></td>
+</tr>
+</tbody></table>
+</div>
+</div>
+<div id="doulist">
+<h2>热门片单</h2>
+<ul>
+<li>
+<span>1734推荐</span>
+<div class="title"><a href="https://www.douban.com/doulist/26095/" target="_blank">➠❍日本《电影旬报》年度十佳影片</a></div>
+</li>
+<li>
+<span>114推荐</span>
+<div class="title"><a href="https://www.douban.com/doulist/4026601/" target="_blank">英国历史</a></div>
+</li>
+<li>
+<span>27推荐</span>
+<div class="title"><a href="https://www.douban.com/doulist/4353226/" target="_blank">中国大陆综艺节目时间表</a></div>
+</li>
+<li>
+<span>2推荐</span>
+<div class="title"><a href="https://www.douban.com/doulist/4237359/" target="_blank">2016年日本国内公映</a></div>
+</li>
+<li>
+<span>240推荐</span>
+<div class="title"><a href="https://www.douban.com/doulist/1215999/" target="_blank">恐怖伪记录片大全！</a></div>
+</li>
+</ul>
+</div>
+<div id="contact-and-cooperation">
+<div class="contact-and-cooperation-hd">
+<h2>合作联系</h2>
+</div>
+<div class="contact-and-cooperation-bd">
+<ul>
+<li>电影合作邮箱：<img src="assets/images/email_movie.png"/></li>
+<li>电视剧合作邮箱：
+
+                        <img src="assets/images/email_tv.png"/>
+<img class="new" src="assets/images/ic_new.700dc1cb648c.png"/>
+</li>
+</ul>
+</div>
+</div>
+<br/>
+<div class="contact mod">
+<h2>关注我们</h2>
+<ul class="embassy-list clearfix">
+<li>
+<a class="icon-embassy-weibo" href="https://weibo.com/doubanfilm" target="_blank"></a>
+<a class="primary-link" href="https://weibo.com/doubanfilm" target="_blank">微博</a>
+</li>
+<li>
+<a class="icon-embassy-weixin">
+<div class="hover"><img height="130px" src="assets/images/home_wechat_qrcode@2x.jpg" width="130px"/></div>
+</a>
+<a class="primary-link">微信</a>
+</li>
+<li>
+<a class="icon-embassy-bite-me" href="https://weibo.com/doubanzui" target="_blank"></a>
+<a class="primary-link" href="https://weibo.com/doubanzui" target="_blank">瓣嘴</a>
+</li>
+<li>
+<a class="icon-embassy-club-site" href="https://www.douban.com/people/nobodyfilm/" target="_blank"></a>
+<a class="primary-link" href="https://www.douban.com/people/nobodyfilm/" target="_blank">光影club</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="extra">
+</div>
+</div>
+</div>
+<div id="footer">
+<div class="footer-extra"></div>
+<span class="fleft gray-link" id="icp">
+
+    © 2005－2026 douban.com, all rights reserved 北京豆网科技有限公司
+
+</span>
+<a hidden="" href="https://www.douban.com/hnypt/variformcyst.py"></a>
+<span class="fright">
+<a href="https://www.douban.com/about">关于豆瓣</a>
+
+    · <a href="https://www.douban.com/jobs">在豆瓣工作</a>
+
+    · <a href="https://www.douban.com/about?topic=contactus">联系我们</a>
+
+    · <a href="https://www.douban.com/about/legal">法律声明</a>
+
+    
+
+    · <a href="https://help.douban.com/?app=movie" target="_blank">帮助中心</a>
+
+    · <a href="https://www.douban.com/doubanapp/">移动应用</a>
+</span>
+</div>
+</div>
+</body></html>

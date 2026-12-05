@@ -1,0 +1,89 @@
+
+        .ui-slide-item .rating .rating-type {
+            color: #9b9b9b;
+            margin-right: 3px;
+        }
+        .ui-slide-item .rating .rating-type-score {
+            color: #e09015;
+        }
+    
+        .review{overflow:hidden;zoom:1;margin-bottom:24px;padding-bottom:24px;border-bottom:1px solid #eaeaea;}
+        .review-hd{float:left;width:68px;}
+        .review-hd img{width:68px;}
+        .review-bd{padding-left:83px;}
+        .review-bd h3{margin:0;height:auto;background:none;}
+        .review-bd .review-meta{color:#666;padding:5px 0;}
+        .review-bd .review-meta a{color:#666;}
+        .review-bd .review-meta a:hover {color:#fff;}
+        .review-bd .review-content{line-height:20px;}
+        #reviews .last{border:0 none;}
+    
+        .rating_answer {
+            margin: 0 0 20px;
+            padding: 12px 0 12px 18px;
+            line-height: 1.5;
+            background: #f2f7f6;
+            border-radius: 4px;
+            width: 282px;
+        }
+        .rating_answer ul {
+            font-size: 14px;
+            color: #cedcd9;
+        }
+        .rating_answer li {
+            list-style: none;
+            font-size: 13px;
+        }
+    
+    #content .hot_link h2 {
+        margin: 0;
+        padding: 0;
+        border: 0 none;
+        color: #072;
+    }
+    .hot_link {
+        margin: 0 0 20px;
+        padding: 16px 0 16px 18px;
+        line-height: 1.5;
+        background: #f2f7f6;
+        border-radius: 4px;
+        width: 282px;
+    }
+    .hot_link ul {
+        font-size: 14px;
+        list-style: disc inside;
+        color: #cedcd9;
+    }
+    .hot_link li {
+        margin-top: 8px;
+        list-style: none;
+        font-size: 13px;
+    }
+  
+        #doulist h2 {
+          border-bottom: none;
+          padding-bottom: 0;
+          margin-bottom: 10px;
+        }
+        .icon-on-air{
+            font-size:12px;
+            margin-left:15px;
+            background-color:#71B5DE;
+            color:#fff;
+            padding:3px 5px;
+            border-radius:3px;
+            white-space: nowrap;
+        }
+
+        #doulist{margin-bottom:40px;}
+        #doulist ul{border-top:1px solid #eee;}
+        #doulist ul li{position:relative;padding:15px 0;border-bottom:1px solid #eee; zoom:1;}
+        #doulist a{font-size:13px;}
+        #doulist .title{width:247px}
+        #doulist li span{font-size:13px;float:right;color:#999;}
+    
+        #contact-and-cooperation li{line-height:24px;}
+        #contact-and-cooperation .mail{width:150px;}
+        #contact-and-cooperation img{height:14px;margin-top:-2px;vertical-align: middle;}
+        #contact-and-cooperation .new {height: auto;margin-top: -3px;}
+    

@@ -1,0 +1,21 @@
+#doulist h2 {
+          border-bottom: none;
+          padding-bottom: 0;
+          margin-bottom: 10px;
+        }
+        .icon-on-air{
+            font-size:12px;
+            margin-left:15px;
+            background-color:#71B5DE;
+            color:#fff;
+            padding:3px 5px;
+            border-radius:3px;
+            white-space: nowrap;
+        }
+
+        #doulist{margin-bottom:40px;}
+        #doulist ul{border-top:1px solid #eee;}
+        #doulist ul li{position:relative;padding:15px 0;border-bottom:1px solid #eee; zoom:1;}
+        #doulist a{font-size:13px;}
+        #doulist .title{width:247px}
+        #doulist li span{font-size:13px;float:right;color:#999;}
